@@ -4,6 +4,53 @@
 const projects = [
   {
     icon: `<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+    viewBox="0 0 24 24" fill="none" stroke="currentColor"
+    stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+    class="h-3 w-3 text-white">
+    <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+    <path d="M8 21h8M2 17h20v2a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z"></path>
+  </svg>`,
+    title: "Tolido E-commerce Platform",
+    freelance: "Freelance",
+    live: "https://market.tolido-group.com/en",
+
+    description: `
+A full e-commerce platform built with a multi-region architecture and bilingual support (Arabic/English).
+The system includes a powerful CRM and CME to manage products, orders, users, and dynamic content across different regions.
+  `,
+
+    technologies: [
+      "Next.js",
+      "React.js",
+      "Tailwind CSS",
+      "Ant Design",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Docker",
+      "Cloudinary",
+      "gtag (Google Analytics)",
+      "VPS (Hostinger)",
+    ],
+
+    details: `
+Developed the full frontend using Next.js (App Router), React, Tailwind, and AntD with complete bilingual support (AR/EN).
+
+Built a scalable backend using Node.js and MongoDB with optimized product queries and high-performance APIs.
+
+Designed and implemented a full CRM system to manage products, orders, and user accounts with role-based access control.
+
+Built a custom CME (Content Management Engine) to dynamically manage and update multiple pages across different regions.
+
+Implemented advanced search supporting both Arabic and English, including Arabic keyword normalization.
+
+Integrated Cloudinary for image management and Google gtag for analytics and conversion tracking.
+
+Containerized the entire application using Docker and deployed it on a Hostinger VPS with optimized performance and uptime.
+  `,
+  },
+  {
+    icon: `<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
       viewBox="0 0 24 24" fill="none" stroke="currentColor"
       stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
       class="h-3 w-3 text-white">
@@ -11,6 +58,7 @@ const projects = [
       <path d="M8 21h8M2 17h20v2a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z"></path>
     </svg>`,
     title: "ـ ِكTabook - Smart e-Book Platform",
+    demo: "https://drive.google.com/drive/folders/1DsX92rg3zdS49gtNKVVEww_Jaei0H10l",
     description: `Developed ـ ِكTabook, a digital library platform for reading, listening, and community engagement. `,
     technologies: [
       "React.js",
@@ -28,67 +76,111 @@ const projects = [
     github: "https://github.com/MohammedAmr04/front-end-graduation",
   },
   {
-    icon: `<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"   
-      viewBox="0 0 24 24" fill="none" stroke="currentColor"   
-      stroke-width="2" stroke-linecap="round" stroke-linejoin="round"   
-      class="h-3 w-3 text-white">   
-      <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>   
-      <path d="M8 21h8M2 17h20v2a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z"></path> 
-    </svg> `,
-    title: "Art Gallery",
-    description:
-      "A dynamic web application connecting artists and art enthusiasts, enabling artwork showcasing and real-time auctions. Built with React, .NET, and SignalR for seamless bidding and interactive user experiences.",
+    icon: `<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+    viewBox="0 0 24 24" fill="none" stroke="currentColor"
+    stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+    class="h-3 w-3 text-white">
+    <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+    <path d="M8 21h8M2 17h20v2a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z"></path>
+  </svg>`,
+
+    title: "Dash-Stack | Modern Admin Dashboard & Data Visualization",
+
+    description: `
+A high-performance admin dashboard engineered to streamline data administration and content management.
+Built with the latest web standards (Next.js 15 & React 19), serving as a centralized hub for visualizing
+complex datasets and managing digital assets with secure CRUD operations and real-time analytics.
+  `,
+
     technologies: [
-      "React.js",
-      ".NET Core",
-      "JavaScript",
-      "Bootstrap",
-      "signalR",
-      "RESTful API",
-      "JWT",
+      "Next.js 15 (App Router)",
+      "React 19",
+      "TypeScript",
+      "Supabase (PostgreSQL)",
+      "Tailwind CSS",
+      "Ant Design",
+      "TanStack Query (React Query)",
+      "Recharts",
+      "Axios",
+      "next-intl",
+      "Lucide React",
+      "Day.js",
     ],
-    details: `Developed a responsive frontend using React for a user-friendly interface.
+    demo: "https://drive.google.com/drive/folders/1WN3Acgj82jD1tdp-6DKfsWKgoLXlWSr2",
+    github: "https://github.com/MohammedAmr04/dash-stack",
+    details: `
+Developed a scalable and type-safe admin dashboard using Next.js 15 (App Router) and React 19,
+designed for enterprise-level data administration and content management.
 
+Implemented advanced data visualization using Recharts to present complex datasets through
+interactive and responsive charts.
 
+Enabled full internationalization (i18n) with next-intl, allowing seamless language switching
+for global user accessibility.
 
-Implemented real-time auction functionality with SignalR to prevent bidding conflicts.
+Built a robust file management system supporting uploads, previews, and secure handling
+of files including PDFs.
 
+Integrated secure authentication and role-based access control using Supabase,
+ensuring protected CRUD operations and data integrity.
 
+Optimized server-state management and performance using TanStack Query,
+leveraging caching and optimistic updates for a smooth user experience.
 
-Built a secure backend with .NET, featuring robust authentication and role-based access control.
-
-
-
-Ensured scalability and clean code through Agile practices and regular code reviews.`,
-    github: "https://github.com/MohammedAmr04/Art-Gallery-system",
+Designed a responsive, mobile-first UI using Tailwind CSS and Ant Design,
+ensuring consistency across all screen sizes.
+  `,
   },
-  {
-    icon: `<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"     
-      viewBox="0 0 24 24" fill="none" stroke="currentColor"     
-      stroke-width="2" stroke-linecap="round" stroke-linejoin="round"     
-      class="h-3 w-3 text-white">     
-      <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>     
-      <path d="M8 21h8M2 17h20v2a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z"></path>   
-    </svg>`,
-    title: "World wise - Travel Guide",
-    description:
-      "A modern React application for tracking travel experiences. Add visited cities, view them on an interactive map, and organize journeys by country. Built with React, react-leaflet, and JSON Server for a responsive, intuitive interface.",
-    technologies: ["RESTful API", "React.js", "react-leaflet", "JSON Server"],
-    details: `Developed a dynamic frontend using React  for a seamless user experience.
+  //   {
+  //     icon: `<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+  //       viewBox="0 0 24 24" fill="none" stroke="currentColor"
+  //       stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+  //       class="h-3 w-3 text-white">
+  //       <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+  //       <path d="M8 21h8M2 17h20v2a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z"></path>
+  //     </svg> `,
+  //     title: "Art Gallery",
+  //     description:
+  //       "A dynamic web application connecting artists and art enthusiasts, enabling artwork showcasing and real-time auctions. Built with React, .NET, and SignalR for seamless bidding and interactive user experiences.",
+  //     technologies: [
+  //       "React.js",
+  //       ".NET Core",
+  //       "JavaScript",
+  //       "Bootstrap",
+  //       "signalR",
+  //       "RESTful API",
+  //       "JWT",
+  //     ],
+  //     details: `Developed a responsive frontend using React for a user-friendly interface.
 
+  // Implemented real-time auction functionality with SignalR to prevent bidding conflicts.
 
+  // Built a secure backend with .NET, featuring robust authentication and role-based access control.
 
-Integrated react-leaflet to display interactive maps for visualizing travel locations.
+  // Ensured scalability and clean code through Agile practices and regular code reviews.`,
+  //     github: "https://github.com/MohammedAmr04/Art-Gallery-system",
+  //   },
+  //   {
+  //     icon: `<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+  //       viewBox="0 0 24 24" fill="none" stroke="currentColor"
+  //       stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+  //       class="h-3 w-3 text-white">
+  //       <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+  //       <path d="M8 21h8M2 17h20v2a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z"></path>
+  //     </svg>`,
+  //     title: "World wise - Travel Guide",
+  //     description:
+  //       "A modern React application for tracking travel experiences. Add visited cities, view them on an interactive map, and organize journeys by country. Built with React, react-leaflet, and JSON Server for a responsive, intuitive interface.",
+  //     technologies: ["RESTful API", "React.js", "react-leaflet", "JSON Server"],
+  //     details: `Developed a dynamic frontend using React  for a seamless user experience.
 
+  // Integrated react-leaflet to display interactive maps for visualizing travel locations.
 
+  // Utilized JSON Server as a mock backend for efficient data management and API simulation.
 
-Utilized JSON Server as a mock backend for efficient data management and API simulation.
-
-
-
-Ensured responsive design and clean code through Agile practices and regular code reviews.`,
-    github: "https://github.com/MohammedAmr04/Worldwise",
-  },
+  // Ensured responsive design and clean code through Agile practices and regular code reviews.`,
+  //     github: "https://github.com/MohammedAmr04/Worldwise",
+  //   },
 ];
 
 document.addEventListener("DOMContentLoaded", function () {
@@ -229,7 +321,7 @@ document.addEventListener("DOMContentLoaded", function () {
         // Direct project icon tooltip update
         document
           .querySelectorAll(
-            ".project-github-icon, .project-demo-icon, .project-freelance-icon"
+            ".project-github-icon, .project-demo-icon, .project-freelance-icon , .project-live-icon "
           )
           .forEach((icon) => {
             const tooltip = icon.querySelector(".icon-tooltip");
@@ -485,6 +577,17 @@ document.addEventListener("DOMContentLoaded", function () {
         </div>
       `;
 
+    //    ${
+    //   project.freelance
+    //     ? `
+    //   <span class="p-0.5 !text-white rounded-full hover:bg-white hover:bg-opacity-10 transition-colors project-icon project-freelance-icon" aria-label="Freelance Project" style="position:relative">
+    //     <img src="./public/icons/freelance.svg" alt="Freelance Project" class="h-3.5 w-3.5" width="14" height="14">
+    //     <div class="icon-tooltip" style="position:absolute;bottom:135%;left:50%;transform:translateX(-50%) translateY(10px);background-color:rgba(50,50,50,0.95);color:white;padding:5px 9px;border-radius:6px;font-size:11px;white-space:nowrap;opacity:0;visibility:hidden;z-index:9999;pointer-events:none;transition:all 0.2s ease;text-align:center;border:1px solid rgba(255,255,255,0.15);">Freelance Project</div>
+    //   </span>
+    // `
+    //     : ""
+    // }
+
     // Create links for GitHub, demo and freelance badge if available
     const linksHTML = `
         <div class="flex items-center gap-0.5 ml-1">
@@ -502,19 +605,20 @@ document.addEventListener("DOMContentLoaded", function () {
             project.demo
               ? `
             <a href="${project.demo}" target="_blank" rel="noopener noreferrer" class="p-0.5 rounded-full hover:bg-white hover:bg-opacity-10 transition-colors project-icon project-demo-icon" aria-label="View Live Demo" style="position:relative">
-              <img src="./public/icons/link.svg" alt="Demo Link" class="h-3 w-3" width="12" height="12">
+              <img src="./public/icons/play.svg" alt="Demo Link" class="h-3 w-3" width="12" height="12">
               <div class="icon-tooltip" style="position:absolute;bottom:135%;left:50%;transform:translateX(-50%) translateY(10px);background-color:rgba(50,50,50,0.95);color:white;padding:5px 9px;border-radius:6px;font-size:11px;white-space:nowrap;opacity:0;visibility:hidden;z-index:9999;pointer-events:none;transition:all 0.2s ease;text-align:center;border:1px solid rgba(255,255,255,0.15);">View Live Demo</div>
             </a>
           `
               : ""
           }
+
           ${
-            project.freelance
+            project.live
               ? `
-            <span class="p-0.5 rounded-full hover:bg-white hover:bg-opacity-10 transition-colors project-icon project-freelance-icon" aria-label="Freelance Project" style="position:relative">
-              <img src="./public/icons/freelance.svg" alt="Freelance Project" class="h-3.5 w-3.5" width="14" height="14">
-              <div class="icon-tooltip" style="position:absolute;bottom:135%;left:50%;transform:translateX(-50%) translateY(10px);background-color:rgba(50,50,50,0.95);color:white;padding:5px 9px;border-radius:6px;font-size:11px;white-space:nowrap;opacity:0;visibility:hidden;z-index:9999;pointer-events:none;transition:all 0.2s ease;text-align:center;border:1px solid rgba(255,255,255,0.15);">Freelance Project</div>
-            </span>
+            <a href=${project.live} class="p-0.5 rounded-full hover:bg-white hover:bg-opacity-10 transition-colors project-icon project-live-icon" aria-label="Live Project" style="position:relative">
+              <img src="./public/icons/external-link.svg" alt="Live Project" class="h-3.5 w-3.5" width="14" height="14">
+              <div class="icon-tooltip" style="position:absolute;bottom:135%;left:50%;transform:translateX(-50%) translateY(10px);background-color:rgba(50,50,50,0.95);color:white;padding:5px 9px;border-radius:6px;font-size:11px;white-space:nowrap;opacity:0;visibility:hidden;z-index:9999;pointer-events:none;transition:all 0.2s ease;text-align:center;border:1px solid rgba(255,255,255,0.15);">Live Project</div>
+            </a>
           `
               : ""
           }
