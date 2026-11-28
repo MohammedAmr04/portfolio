@@ -4,8 +4,8 @@
   "description": "Mohammed Amr personal portfolio website",
   "main": "index.html",
   "scripts": {
-    "start": "serve",
-    "build": "echo No build step required"
+    "start": "node init && serve",
+    "build": "node init && echo No build step required"
   },
   "dependencies": {
     "serve": "^14.2.1"
